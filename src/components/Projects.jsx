@@ -1,5 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import { projectsData } from "../data/projectsData";
 import ProjectCard from "./ProjectCard";
 
@@ -23,22 +23,26 @@ export const Projects = () => {
 >
 
       {/* Section Title */}
-      <div className="flex items-center justify-center">
-        <motion.h2
-          className="text-4xl font-bold mb-10 p-4 text-center"
+      <div className="mb-10 flex flex-col items-center justify-center text-center">
+        <Motion.h2
+          className="p-4 text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: false, amount: 0.3 }}
           variants={titleVariants}
         >
           Projects
-        </motion.h2>
+        </Motion.h2>
+        <span
+          className="h-px w-24 bg-gradient-to-r from-transparent via-[var(--main-color)] to-transparent"
+          aria-hidden="true"
+        />
       </div>
 
       {/* Card Grid */}
       <div className="flex flex-wrap justify-center gap-10 max-w-[1200px] mx-auto">
         {projectsData.map((project, index) => (
-          <motion.div
+          <Motion.div
             key={index}
             initial="hidden"
             whileInView="visible"
@@ -47,7 +51,7 @@ export const Projects = () => {
             transition={{ delay: index * 0.2 }} // stagger effect
           >
             <ProjectCard {...project} />
-          </motion.div>
+          </Motion.div>
         ))}
       </div>
     </section>

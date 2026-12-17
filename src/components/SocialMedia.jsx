@@ -4,7 +4,6 @@ import leetcodeIcon from '../assets/icon/leetcodebw.svg'; // Ensure you have a L
 export const SocialMedia = ({ darkMode }) => {
   // Define colors for light/dark mode
   const color = darkMode ? '#f5f6f7' : '#1b1b32'; // text color
-  const lineColor = darkMode ? '#f5f6f7' : '#1b1b32';
 
   return (
     <div className="hidden md:flex fixed bottom-0 left-8 z-50 flex flex-col items-center space-y-6">

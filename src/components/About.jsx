@@ -1,6 +1,6 @@
 // src/components/About.jsx
 import React from "react";
-import aboutImg from "../assets/illustrations/g.jpg";
+import aboutImg from "../assets/illustrations/shrikant.png";
 import neuralNetworkIcon from '../assets/icon/neural-network.png';
 
 const About = () => {

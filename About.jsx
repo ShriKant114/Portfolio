@@ -1,6 +1,6 @@
 // src/components/About.jsx
 import React from "react";
-import aboutImg from "../assets/illustrations/g.jpg";
+import aboutImg from "../assets/illustrations/Shrikant.png";
 
 const About = () => {
   return (

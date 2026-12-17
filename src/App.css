@@ -6,6 +6,33 @@
     --main-color: rgb(21, 72, 225);
     --curent-color: #000000;
     --current-color-line: rgb(176, 176, 176);
+    --timeline-track: rgba(0, 0, 0, 0.12);
+    --timeline-accent: rgb(21, 72, 225);
+    --timeline-accent-soft: rgba(21, 72, 225, 0.18);
+    --timeline-card: rgba(255, 255, 255, 0.75);
+    --timeline-border: rgba(0, 0, 0, 0.10);
+    --timeline-glow: rgba(21, 72, 225, 0.22);
+    --timeline-section-bg: none;
+    --timeline-card-sheen: none;
+    --timeline-art: rgba(0, 0, 0, 0.015);
+    --timeline-index: rgba(0, 0, 0, 0.05);
+    --art-line-1: #1e293b;
+    --art-line-2: #4338ca;
+    --art-line-3: #1d4ed8;
+    --art-accent: #1548e1;
+    --art-accent-2: #0e7490;
+    --timeline-power-accent: #b45309;
+    --timeline-power-accent-soft: rgba(180, 83, 9, 0.14);
+    --timeline-edtech-accent: #4338ca;
+    --timeline-edtech-accent-soft: rgba(67, 56, 202, 0.14);
+    --art-device: rgba(238, 242, 255, 0.96);
+    --art-halo-power: #1548e1;
+    --art-halo-learn: #6366f1;
+    --art-stop-1: 0.85;
+    --art-stop-2: 0.75;
+    --art-stop-3: 0.7;
+    --art-shadow: rgba(15, 23, 42, 0.16);
+    --timeline-art-fade: 0.15;
 }
 
 body.dark {
@@ -16,6 +43,34 @@ body.dark {
     --main-color: rgb(216, 148, 23);
     --current-color: #ffffff;
     --current-color-line: rgb(255, 255, 255);
+    --timeline-track: rgba(255, 255, 255, 0.16);
+    --timeline-accent: rgb(216, 148, 23);
+    --timeline-accent-soft: rgba(216, 148, 23, 0.16);
+    --timeline-card: rgba(255, 255, 255, 0.07);
+    --timeline-border: rgba(255, 255, 255, 0.16);
+    --timeline-glow: rgba(216, 148, 23, 0.16);
+    --timeline-section-bg: radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.06), transparent 58%),
+        radial-gradient(ellipse at 50% 100%, rgba(255, 255, 255, 0.035), transparent 55%);
+    --timeline-card-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.07), transparent 58%);
+    --timeline-art: rgba(255, 255, 255, 0.025);
+    --timeline-index: rgba(255, 255, 255, 0.06);
+    --art-line-1: #f5f3ff;
+    --art-line-2: #c4b5fd;
+    --art-line-3: #93c5fd;
+    --art-accent: #fbbf24;
+    --art-accent-2: #67e8f9;
+    --timeline-power-accent: #f5b74a;
+    --timeline-power-accent-soft: rgba(245, 183, 74, 0.18);
+    --timeline-edtech-accent: #a78bfa;
+    --timeline-edtech-accent-soft: rgba(167, 139, 250, 0.18);
+    --art-device: rgba(11, 11, 11, 0.38);
+    --art-halo-power: #fbbf24;
+    --art-halo-learn: #a78bfa;
+    --art-stop-1: 0.5;
+    --art-stop-2: 0.45;
+    --art-stop-3: 0.4;
+    --art-shadow: rgba(0, 0, 0, 0.45);
+    --timeline-art-fade: 0.6;
 }
 
 body {
