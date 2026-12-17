@@ -18,7 +18,7 @@ export const Navbar = ({ darkMode, setDarkMode }) => {
             <a href="#about" className="hover:text-gray-400">About</a>
             <a href="#experience" className="hover:text-gray-400">Skills</a>
             <a href="#journey" className="hover:text-gray-400">Experience</a>
-            <a href="#project" className="hover:text-gray-400">Project</a>
+            <a href="#project" className="hover:text-gray-400">Projects</a>
             <a href="#contact" className="hover:text-gray-400">Contact</a>
           </div>
 
