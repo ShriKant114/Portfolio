@@ -6,7 +6,7 @@ import {
     useScroll,
     useSpring,
 } from "framer-motion";
-import OPTUS from "../assets/icon/optus.png";
+import OPTUS from "../assets/icon/OPTUS.png";
 import MPPKVVKL from "../assets/icon/MPPKVVKL.png";
 
 const experienceData = [
